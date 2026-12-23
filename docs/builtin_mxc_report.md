@@ -1,4 +1,4 @@
-# __builtin_mxc symbol report (2026-12-22 17:20 UTC)
+# __builtin_mxc symbol report (2026-12-23 16:57 UTC)
 
 **Total unique symbols across all repositories: 222**
 
