@@ -1,6 +1,13 @@
-# __builtin_mxc symbol report (2026-12-23 16:57 UTC)
+# __builtin_mxc symbol report (2026-12-24 16:56 UTC)
 
 **Total unique symbols across all repositories: 222**
+
+### [MetaX-MACA/Onnxruntime](https://github.com/MetaX-MACA/Onnxruntime) (functions: 4)
+
+ 1. __builtin_mxc_mma_16x16x16f16
+ 2. __builtin_mxc_mma_16x16x16i8
+ 3. __builtin_mxc_pk_fma_f32
+ 4. __builtin_mxc_rcpf
 
 ### [MetaX-MACA/vLLM-metax](https://github.com/MetaX-MACA/vLLM-metax) (functions: 22)
 
@@ -229,13 +236,6 @@
 24. __builtin_mxc_schedbound_end
 25. __builtin_mxc_stg_b128_predicator
 26. __builtin_mxc_stg_b64_predicator
-
-### [MetaX-MACA/Onnxruntime](https://github.com/MetaX-MACA/Onnxruntime) (functions: 4)
-
- 1. __builtin_mxc_mma_16x16x16f16
- 2. __builtin_mxc_mma_16x16x16i8
- 3. __builtin_mxc_pk_fma_f32
- 4. __builtin_mxc_rcpf
 
 ### [MetaX-MACA/ppl.llm.serving](https://github.com/MetaX-MACA/ppl.llm.serving) (functions: 4)
 
