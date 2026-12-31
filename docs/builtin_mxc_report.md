@@ -1,6 +1,10 @@
-# __builtin_mxc symbol report (2026-12-30 17:24 UTC)
+# __builtin_mxc symbol report (2026-12-31 17:39 UTC)
 
-**Total unique symbols across all repositories: 222**
+**Total unique symbols across all repositories: 223**
+
+### [MetaX-MACA/MACA-GROMACS-ESP](https://github.com/MetaX-MACA/MACA-GROMACS-ESP) (functions: 1)
+
+ 1. __builtin_mxc_rcpf
 
 ### [MetaX-MACA/vLLM-metax](https://github.com/MetaX-MACA/vLLM-metax) (functions: 22)
 
